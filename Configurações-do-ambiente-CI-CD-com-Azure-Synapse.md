@@ -2,9 +2,9 @@
 
 ## Autores:
 
-Bruno Andrade
-Raphael Freixo
-Vinícius Peters
+Bruno Andrade<br>
+Raphael Freixo<br>
+Vinícius Peters<br>
 
 ## Pré-requisitos:
 

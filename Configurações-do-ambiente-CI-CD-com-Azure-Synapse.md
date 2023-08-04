@@ -6,7 +6,7 @@
 * Conta no github com repositório criado;
 * Permissão de READER ao resource group;
 * Permissão de CONTRIBUTOR ao Synapse-Production;
-* Criar permissao de artefato e editor dentro do Synapse-Production;
+* Conceder permissão do Service Principal dentro do Synapse-Production;
 * Possuir ambiente Synapse de DEV e PROD;<br><br>
 
 ## Primeiros passos:

@@ -2,6 +2,7 @@
 
 ## Pré-requisitos:
 
+
 * Possuir usuário de serviço com permissao de acesso ao synapse;
 * Conta no github com repositório criado;
 * Permissão de READER ao resource group;

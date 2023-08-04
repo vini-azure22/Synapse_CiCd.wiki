@@ -1,5 +1,11 @@
 #  Configuracoes CI/CD 
 
+## Autores:
+
+Bruno Andrade
+Raphael Freixo
+Vinícius Peters
+
 ## Pré-requisitos:
 
 * Possuir usuário de serviço com permissao de acesso ao synapse;

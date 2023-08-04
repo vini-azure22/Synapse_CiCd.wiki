@@ -1,6 +1,6 @@
 #  Configuracoes CI/CD 
 
-## Pré-requisitos:
+## Pré-requisito:
 
 
 * Possuir usuário de serviço com permissao de acesso ao synapse;

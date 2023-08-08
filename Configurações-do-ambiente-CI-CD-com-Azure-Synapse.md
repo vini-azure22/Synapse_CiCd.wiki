@@ -96,14 +96,18 @@ A imagem abaixo mostra como encontrar esses parâmetros no seu workspace:
 * RESOURCEGROUP
 * SUBSCRIPTIONID
 
-Para o **CLIENTID**, acesse o Azure Active Directory, vá nas opções na lateral esquerda e selecionar app registration como mostra a imagem:
+Para o SUBSCRIPTIONID você deve abrir seu workspace e logo sem seguida verá o parâmetro:
+<br><br>
+<img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/4b24e1df-d45e-4078-9a2a-68f5df4e3089">
 
+Para o **CLIENTID**, acesse o Azure Active Directory, vá nas opções na lateral esquerda e selecionar App registration como mostra a imagem:
+<br><br>
 <img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/df66c914-fb40-4ea7-a6ff-22a260d3cbaa"><br><br>
-
+<br><br>
 Após isso, deve ser criado um usuário que será atríbuido permissões nos próximos passos:<br><br>
-
+<br><br>
 <img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/b20c0112-58c8-4e79-9e71-c353a8ca292a"><br>
-
+<br><br>
 Na aba All Aplications, você encontrará o usuário criado e seu **CLIENTID**:<br><br>
 
 <img width="1000" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/647496ae-abd9-4b8e-b361-5133fd89ba52"><br>

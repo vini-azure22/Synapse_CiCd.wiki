@@ -61,15 +61,15 @@ Esses serão os secrets que terão que ser atribuídos no Github e estão sublin
 * SUBSCRIPTIONID
 * TENANTID
 
-
+<br><br>
 <img width="700" alt="MicrosoftTeams-image(18)" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c085bbd7-fe34-4997-a51d-a4f1ff465fb8">
-
+<br><br>
 
 
 Após isso, vá em **settings**, e ao lado esquerdo da tela, vá em **Secrets and variables>Actions**. Na aba "Secrets", selecione **"New repository secret"**. Nesse repositório que será atribuído o valor das variáveis que serão herdadas no arquivo syn-deploy.yml.
-
+<br><br>
 <img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a744988a-e72f-4b05-a720-bc482f50bd3c">
-
+<br><br>
 
 Atribua o nome do secret e o valor. Nesse caso, será atribuído para cada um desses:
 

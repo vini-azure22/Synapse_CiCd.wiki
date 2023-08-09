@@ -166,13 +166,14 @@ Após isso, vá em **Access control** no menu lateral esquerdo e clicar em **Adi
 # Configurar Azure Key Vault
 **Deverá ser criado um Key Vault para cada ambiente Synapse DEV e PROD**.
 
-Passo 1: Em sua conta do Synapse, vá até a barra de pesquisa e digite por **Key Vault**, e após isso clique em **Create**<br>
+Passo 1: Em sua conta do Synapse, vá até a barra de pesquisa e digite por **Key Vault**, e após isso clique em **Create**
+<br><br>
 ![MicrosoftTeams-image (28)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/aea32c73-2fe9-45eb-a110-48ab4b651220)
-
-Após isso, preencha as informações de criação do key vault atribuindo o resource group que foi criado no Synapse de Desenvolvimento. Em seguida, vá até Next e Review+Create. <br>
-
+<br><br>
+Após isso, preencha as informações de criação do key vault atribuindo o resource group que foi criado no Synapse de Desenvolvimento. Em seguida, vá até Next e Review+Create. 
+<br><br>
 ![MicrosoftTeams-image (30)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a0f521a5-f8f3-4249-96c0-28d95324c963)
-
+<br><br>
 Após dar permissão de acesso ao usuário para criar os Secrets dentro do Key-Vault, crie os secrets com o mesmo nome do arquivo .yml dos passos anteriores.(argumentar melhor).
 ![MicrosoftTeams-image (32)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/8ac96d49-fed9-4748-91bd-32e353bdbe3a)
 
@@ -181,16 +182,17 @@ Após dar permissão de acesso ao usuário para criar os Secrets dentro do Key-V
 
 Para o ambiente de produção você deve seguir os passos a seguir:
  
-Ir no Key Vault, clicar na lateral esquerda em **Access Control(IAM)** e em seguida abra **Role Assignments** e procure por **KEY VAULT SECRETS OFFICER**. Em seguida, aperte em Next.
+Ir no Key Vault, clicar na lateral esquerda em **Access Control(IAM)** e em seguida abra **Role Assignments** e procure por **KEY VAULT SECRETS OFFICER**. Em seguida, clique em Next:
+<br><br>
 ![Untitled](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c4b6a4d2-ec4e-4dda-b556-a6558701b14b)
-
+<br><br>
 Feito isso, vá em **Members** e na opção **Assign access to** selecione **"Managed identity"**. Depois de selecionado, clique em **+Select Members**.
 ![MicrosoftTeams-image (35)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/1eee6650-428e-4f7d-8938-018bfe8ae37c)
-
+<br><br>
 Selecione sua subscription. Em **Managed Identity** selecione Synapse workspace(). Depois disso, selecione seu ambiente Synapse de Produção.
-
+<br><br>
 ![MicrosoftTeams-image (37)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/88f5b025-1cc9-4a15-9067-27d47966a824)
-
+<br><br>
 
 
 

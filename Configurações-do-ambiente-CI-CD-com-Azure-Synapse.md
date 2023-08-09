@@ -175,8 +175,9 @@ Após isso, preencha as informações de criação do key vault atribuindo o res
 ![MicrosoftTeams-image (30)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a0f521a5-f8f3-4249-96c0-28d95324c963)
 <br><br>
 Após dar permissão de acesso ao usuário para criar os Secrets dentro do Key-Vault, crie os secrets com o mesmo nome do arquivo .yml dos passos anteriores.(argumentar melhor).
+<br><br>
 ![MicrosoftTeams-image (32)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/8ac96d49-fed9-4748-91bd-32e353bdbe3a)
-
+<br><br>
 **Obs: Todo esse passo deve ser feito para ambiente de PRD também, com algumas ressalvas que iremos ver logo a baixo.**
 
 
@@ -193,6 +194,7 @@ Selecione sua subscription. Em **Managed Identity** selecione Synapse workspace(
 <br><br>
 ![MicrosoftTeams-image (37)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/88f5b025-1cc9-4a15-9067-27d47966a824)
 <br><br>
+
 
 
 

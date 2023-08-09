@@ -162,7 +162,6 @@ Após isso, vá em **Access control** no menu lateral esquerdo e clicar em **Adi
 <br><br>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/3437f11a-f249-4ae7-bd22-72c9e5d19ea8">
 <br><br>
-
 ## Configurar Azure Key Vault
 **Deverá ser criado um Key Vault para cada ambiente Synapse DEV e PROD**.
 

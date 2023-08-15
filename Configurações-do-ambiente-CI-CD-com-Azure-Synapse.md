@@ -50,9 +50,15 @@ E no final deve ser colocado o arquivo com os parâmetros de ambiente, no caso o
 
 <img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/80eda514-19c7-4d80-8edf-33a82573a37a">
 
-Dentro do arquivo .yml, você deve adequar as duas linhas "TemplateFile" e "Parameters File" com o nome do seu workspace, como mostra na imagem abaixo, sublinhado em vermelho. Considerando o meu workspace criado, ficou "azure-teste-dev".
+Dentro do arquivo .yml, você deve adequar as tres linhas "TemplateFile","ParametersFile" e "OverrideArmParameters" com o nome do seu workspace, como mostra na imagem abaixo, destacado em vermelho. Considerando o meu workspace criado, ficou "azure-teste-dev".
 Observe que, o arquivo contém linhas que serão valores herdados do Github Secrets(considere os que estão com "${{secrets.____}}).
-Esses serão os secrets que terão que ser atribuídos no Github e estão sublinhados em cinza:
+Esses serão os secrets que terão que ser atribuídos no Github
+<br><br>
+![image](https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/f667ba78-7060-4cea-a2c3-c33ad6bd1c6a)
+<br><br>
+
+*Observação*
+A terceira linha mostrada "OverrideArmParameters" não será preciso alterar nesse momento, pois iremos criar esse arquivo mais pra frente, podendo ser ignorada por enquanto.
 
 * WORKSPACENAME
 * RESOURCEGROUP
@@ -193,7 +199,6 @@ Selecione sua subscription. Em **Managed Identity** selecione Synapse workspace(
 <br><br>
 ![MicrosoftTeams-image (37)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/88f5b025-1cc9-4a15-9067-27d47966a824)
 <br><br>
-
 
 
 

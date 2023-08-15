@@ -32,23 +32,23 @@ Vinícius Peters<br>
 <br><br>
 
 4) Selecionar o repositório desejado e nos campos seguintes adicionar:<br>
-**Branch colaboração:** Colocar a Branch Main<br>
-**Branch de colcaboração:** Deixar default<br>
+**Branch de colaboração:** Colocar a Workspace_publish<br>
+**Branch de publicação:** Colocar a Branch Main<br>
 **Pasta Raíz:** Deixar default<br>
-**Recurso:** Selecionar main <??????????><br>
 <br><br>
-<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/579b61ce-79ec-4287-9cba-30666b61c35c">
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/6287a19e-00c5-4783-a350-df3b8f126a81">
 <br><br>
 
 ## Configurar Github
-Inicialmente, faça uma primeira publicação para que o Synapse crie uma branch chamada "Workspace_publish".
-Dentro da conta do GitHub,repositório do synapse e do workspace-publish, crie um caminho de pastas seguindo este padrão:
-.github/workflows/
+Inicialmente, faça uma primeira publicação no ambiente Sinapse DEV para que o Github crie uma branch chamada "Workspace_publish".
+Dentro da conta do GitHub,repositório do synapse e do workspace-publish, crie um caminho de pastas seguindo este padrão: .github/workflows/
 
-(Colocar arquivo aqui?)
-E no final deve ser colocado o arquivo com os parâmetros de ambiente, no caso o arquivo: syn-deploy.yml
+<br><br>
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/66cf6c3c-05d4-4301-8a01-449b9ab72fdb">
+<br><br>
 
-<img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/80eda514-19c7-4d80-8edf-33a82573a37a">
+E no final deve ser colocado o arquivo com os parâmetros de ambiente, no caso o arquivo: syn-deploy.yml deve ser posto seguindo o path da imagem mostrada acima. 
+
 
 Dentro do arquivo .yml, você deve adequar as tres linhas "TemplateFile","ParametersFile" e "OverrideArmParameters" com o nome do seu workspace, como mostra na imagem abaixo, destacado em vermelho. Considerando o meu workspace criado, ficou "azure-teste-dev".
 Observe que, o arquivo contém linhas que serão valores herdados do Github Secrets(considere os que estão com "${{secrets.____}}).
@@ -173,15 +173,15 @@ Após isso, vá em **Access control** no menu lateral esquerdo e clicar em **Adi
 
 Passo 1: Em sua conta do Synapse, vá até a barra de pesquisa e digite por **Key Vault**, e após isso clique em **Create**
 <br><br>
-![MicrosoftTeams-image (28)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/aea32c73-2fe9-45eb-a110-48ab4b651220)
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/aea32c73-2fe9-45eb-a110-48ab4b651220">
 <br><br>
 Após isso, preencha as informações de criação do key vault atribuindo o resource group que foi criado no Synapse de Desenvolvimento. Em seguida, vá até Next e Review+Create. 
 <br><br>
-![MicrosoftTeams-image (30)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a0f521a5-f8f3-4249-96c0-28d95324c963)
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a0f521a5-f8f3-4249-96c0-28d95324c963'>
 <br><br>
 Após dar permissão de acesso ao usuário para criar os Secrets dentro do Key-Vault, crie os secrets com o mesmo nome do arquivo .yml dos passos anteriores.(argumentar melhor).
 <br><br>
-![MicrosoftTeams-image (32)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/8ac96d49-fed9-4748-91bd-32e353bdbe3a)
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/8ac96d49-fed9-4748-91bd-32e353bdbe3a'>
 <br><br>
 **Obs: Todo esse passo deve ser feito para ambiente de PRD também, com algumas ressalvas que iremos ver logo a baixo.**
 
@@ -190,15 +190,35 @@ Para o ambiente de produção você deve seguir os passos a seguir:
  
 Ir no Key Vault, clicar na lateral esquerda em **Access Control(IAM)** e em seguida abra **Role Assignments** e procure por **KEY VAULT SECRETS OFFICER**. Em seguida, clique em Next:
 <br><br>
-![Untitled](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c4b6a4d2-ec4e-4dda-b556-a6558701b14b)
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c4b6a4d2-ec4e-4dda-b556-a6558701b14b">
 <br><br>
 Feito isso, vá em **Members** e na opção **Assign access to** selecione **"Managed identity"**. Depois de selecionado, clique em **+Select Members**.
-![MicrosoftTeams-image (35)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/1eee6650-428e-4f7d-8938-018bfe8ae37c)
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/1eee6650-428e-4f7d-8938-018bfe8ae37c">
 <br><br>
 Selecione sua subscription. Em **Managed Identity** selecione Synapse workspace(). Depois disso, selecione seu ambiente Synapse de Produção.
 <br><br>
-![MicrosoftTeams-image (37)](https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/88f5b025-1cc9-4a15-9067-27d47966a824)
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/88f5b025-1cc9-4a15-9067-27d47966a824)">
 <br><br>
+
+Agora sua permissão foi atribuida ao ambiente de produção.
+
+O proximo passo você precisa publicar algo novamente em DEV com o KV devidamente criado. Após isso você deverá entrar em seu arquivo TemplateWorkspace e 
+buscar o nome do KV que foi gerado automaticamente (geralmente ele é criado na linha 20) como mostra abaixo:
+<br><br>
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/5e431ae6-8f16-4de0-b4d4-d98653faceb9">
+<br><br>
+Após encontrar esses parametros, crie um arquivo chamado ParameterPRD.json dentro da pasta do seu workspace de DEV e cole esses parametros no formato chave-valor:
+<BR><BR>
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/971224ab-0932-41ca-9363-bb2fc46a809c">
+<BR><BR>
+Após feito isso, você devera voltar no seu arquivo .yaml e na linha de "OverrideArmParameters" e você devera preenchê-lo com o nome de seu workspace e o nome do arquivo que voce criou chamado: ParameterPRD.json assim como mostra a imagem abaixo:
+<br><br>
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/36ea49af-9b94-4716-94a3-989a24090f23">
+<br><br>
+
+### ### ### ### ### ### ### ### ### THE END
+
+
 
 
 

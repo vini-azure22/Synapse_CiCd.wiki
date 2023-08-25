@@ -216,8 +216,6 @@ Após feito isso, você devera voltar no seu arquivo .yaml e na linha de "Overri
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/36ea49af-9b94-4716-94a3-989a24090f23">
 <br><br>
 
-### ### ### ### ### ### ### ### ### THE END
-
 
 
 

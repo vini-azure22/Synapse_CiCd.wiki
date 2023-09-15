@@ -1,10 +1,24 @@
-#  Configurações CI/CD 
+# Implementação de esteira CI/CD (Integração contínua/Entrega contínua)
+CI/CD é um termo abrangente que cobre várias fases do DevOps. CI (integração contínua) é a prática de integrar alterações de código em um repositório várias vezes ao dia. CD tem dois significados: a entrega contínua automatiza as integrações de código, enquanto a implementação contínua libera automaticamente as compilações finais para os usuários finais. Os testes frequentes de CI/CD reduzem erros e defeitos de código, tornando-os essenciais para todo fluxo de trabalho de fluxo de trabalho.
+
+
+## Conteúdos do documento
+  * Autores
+  * Visão Geral
+  * Pré-requisitos
+  * Configuração
+  * Uso
+  * Licença
 
 ## Autores:
 
 Bruno Andrade<br>
 Raphael Freixo<br>
 Vinícius Peters<br>
+
+## Visão geral
+A implementação da esteira CI/CD é necessária para agilizar e padronizar a estrutura de seu ambiente, garantindo a qualidade dos códigos no ambiente de desenvolvimento até sua implementação no ambiente de produção, que é realizada automaticamente após a aprovação dos artefatos.
+Nesse documento contém o procedimento para implementar essa estrutura de CI/CD utilizando Github Actions e o ambiente Azure.
 
 ## Pré-requisitos:
 
@@ -15,7 +29,7 @@ Vinícius Peters<br>
 * Conceder permissão do Service Principal;
 * Possuir ambiente Synapse de Desenvolvimento(DEV) e produção(PROD);<br><br>
 
-## Primeiros passos:
+## Configuração:
 1) Vincular ambiente ao git-hub actions: Abra o Synapse-DEV, selecione a opção **MANAGE** e em seguida a ultima opção de git-configuration, como mostra a imagem abaixo:
 <br><br>
 <img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cd9481c6-6cb6-44de-ad60-46f05e1551a6">
@@ -216,11 +230,33 @@ Após feito isso, você devera voltar no seu arquivo .yaml e na linha de "Overri
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/36ea49af-9b94-4716-94a3-989a24090f23">
 <br><br>
 
+## Uso
+Em sua branch no ambiente de Desenvolvimento após existir mudanças, o processo para levar para produção ira seguir esses passos:
+1) Realize um commit com suas mudanças. No exemplo abaixo, iremos utilizar a "Pipeline 2" que não existe em produção:
+<br><br>
+<img width="587" alt="imagem1" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/30d26293-38b7-444c-8700-d30f4635f8d8">
+<br><br>
+2) Crie um pull request para branch principal. No exemplo é a "main branch": 
+<br><br>
+<img width="202" alt="MicrosoftTeams-image (40)" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/87d75eeb-ae2c-4c42-b63e-62ec5de195fa">
+<br><br>
+3) Após seu Pull Request ser aprovado, a "main branch" ira possuir todas as suas alterações. Portanto, o responsável pelo Pull Request, deverá clicar em Plublicar como mostra a imagem abaixo:
+<br><br>
+<img width="310" alt="IMAGEM3" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/00ed549b-3752-4a26-a5d2-05dbecb80805">
+<br><br>
+4) Aguarde até que a mensagem de sucesso apareça em sua tela:
+<br><br>
+<img width="957" alt="IMAGEM4" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/90c860d6-0638-4854-afb7-aac06e062e5a">
+<br><br>
+5) Após isso, entre no ambiente de produção e você verá suas alterações no ambiente de produção:
+<br><br>
+<img width="232" alt="IMAGEM5" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cb77a586-d007-4661-8598-918092041f05">
+<br><br>
+## Estrutura do projeto
 
+## Licença
 
-
-
-
+3
 
 
 

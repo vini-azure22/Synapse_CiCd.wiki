@@ -142,7 +142,7 @@ Para o **CLIENTSECRET** ainda no passo anterior, na barra de opções lateral es
 
 Coloque uma descrição de sua preferência e no campo abaixo você pode deixar 90 dias por padrão. Após feito isso você pode clicar em *Add* e então voltar para a página anterior:
 <br><br>
-<img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/610c3c7e-1c7c-4ade-9aff-cc3ceea9001c">
+<img width="1000"  height="500" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/610c3c7e-1c7c-4ade-9aff-cc3ceea9001c">
 <br><br>
 
 Com todos os parâmetros preenchidos, entre no seu workspace do Synapse de Produção e vá nas opções de **Access Control(IAM)** e clicar em Role assignment, como mostra a imagem abaixo:
@@ -191,11 +191,11 @@ Passo 1: Em sua conta do Synapse, vá até a barra de pesquisa e digite por **Ke
 <br><br>
 Após isso, preencha as informações de criação do key vault atribuindo o resource group que foi criado no Synapse de Desenvolvimento. Em seguida, vá até Next e Review+Create. 
 <br><br>
-<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a0f521a5-f8f3-4249-96c0-28d95324c963'>
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a0f521a5-f8f3-4249-96c0-28d95324c963">
 <br><br>
 Após dar permissão de acesso ao usuário para criar os Secrets dentro do Key-Vault, crie os secrets com o mesmo nome do arquivo .yml dos passos anteriores.(argumentar melhor).
 <br><br>
-<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/8ac96d49-fed9-4748-91bd-32e353bdbe3a'>
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/8ac96d49-fed9-4748-91bd-32e353bdbe3a">
 <br><br>
 **Obs: Todo esse passo deve ser feito para ambiente de PRD também, com algumas ressalvas que iremos ver logo a baixo.**
 
@@ -204,7 +204,7 @@ Para o ambiente de produção você deve seguir os passos a seguir:
  
 Ir no Key Vault, clicar na lateral esquerda em **Access Control(IAM)** e em seguida abra **Role Assignments** e procure por **KEY VAULT SECRETS OFFICER**. Em seguida, clique em Next:
 <br><br>
-<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c4b6a4d2-ec4e-4dda-b556-a6558701b14b">
+<img width="1600" height="900 alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c4b6a4d2-ec4e-4dda-b556-a6558701b14b">
 <br><br>
 Feito isso, vá em **Members** e na opção **Assign access to** selecione **"Managed identity"**. Depois de selecionado, clique em **+Select Members**.
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/1eee6650-428e-4f7d-8938-018bfe8ae37c">
@@ -230,7 +230,7 @@ Após feito isso, você devera voltar no seu arquivo .yaml e na linha de "Overri
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/36ea49af-9b94-4716-94a3-989a24090f23">
 <br><br>
 
-## Uso
+## Usabilidade
 Em sua branch no ambiente de Desenvolvimento após existir mudanças, o processo para levar para produção ira seguir esses passos:
 1) Realize um commit com suas mudanças. No exemplo abaixo, iremos utilizar a "Pipeline 2" que não existe em produção:
 <br><br>

@@ -235,23 +235,23 @@ Em sua branch no ambiente de Desenvolvimento após existir mudanças, o processo
 1) Realize um commit com suas mudanças. No exemplo abaixo, iremos utilizar a "Pipeline 2" que não existe em produção:
 <br><br>
 <img width="587" alt="imagem1" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/30d26293-38b7-444c-8700-d30f4635f8d8">
-<br><br>
+<br><br><br>
 2) Crie um pull request para branch principal. No exemplo é a "main branch": 
 <br><br>
 <img width="202" alt="MicrosoftTeams-image (40)" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/87d75eeb-ae2c-4c42-b63e-62ec5de195fa">
-<br><br>
+<br><br><br>
 3) Após seu Pull Request ser aprovado, a "main branch" ira possuir todas as suas alterações. Portanto, o responsável pelo Pull Request, deverá clicar em Plublicar como mostra a imagem abaixo:
 <br><br>
 <img width="310" alt="IMAGEM3" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/00ed549b-3752-4a26-a5d2-05dbecb80805">
-<br><br>
+<br><br><br>
 4) Aguarde até que a mensagem de sucesso apareça em sua tela:
 <br><br>
 <img width="957" alt="IMAGEM4" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/90c860d6-0638-4854-afb7-aac06e062e5a">
-<br><br>
+<br><br><br>
 5) Após isso, entre no ambiente de produção e você verá suas alterações no ambiente de produção:
 <br><br>
 <img width="232" alt="IMAGEM5" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cb77a586-d007-4661-8598-918092041f05">
-<br><br>
+<br><br><br>
 ## Estrutura do projeto
 
 ## Licença

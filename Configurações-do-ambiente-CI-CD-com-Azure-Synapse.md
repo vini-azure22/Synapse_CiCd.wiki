@@ -1,5 +1,5 @@
 # Implementação de esteira CI/CD (Integração contínua/Entrega contínua)
-CI/CD é um termo abrangente que cobre várias fases do DevOps. CI (integração contínua) é a prática de integrar alterações de código em um repositório várias vezes ao dia. CD tem dois significados: a entrega contínua automatiza as integrações de código, enquanto a implementação contínua libera automaticamente as compilações finais para os usuários finais. Os testes frequentes de CI/CD reduzem erros e defeitos de código, tornando-os essenciais para todo fluxo de trabalho de fluxo de trabalho.
+<p align="justify"> CI/CD é um termo abrangente que cobre várias fases do DevOps. CI (integração contínua) é a prática de integrar alterações de código em um repositório várias vezes ao dia. CD tem dois significados: a entrega contínua automatiza as integrações de código, enquanto a implementação contínua libera automaticamente as compilações finais para os usuários finais. Os testes frequentes de CI/CD reduzem erros e defeitos de código, tornando-os essenciais para todo fluxo de trabalho de fluxo de trabalho.</p>
 
 
 ## Conteúdos do documento
@@ -17,8 +17,8 @@ Raphael Freixo<br>
 Vinícius Peters<br>
 
 ## Visão geral
-A implementação da esteira CI/CD é necessária para agilizar e padronizar a estrutura de seu ambiente, garantindo a qualidade dos códigos no ambiente de desenvolvimento até sua implementação no ambiente de produção, que é realizada automaticamente após a aprovação dos artefatos.
-Nesse documento contém o procedimento para implementar essa estrutura de CI/CD utilizando Github Actions e o ambiente Azure.
+<p align="justify">A implementação da esteira CI/CD é necessária para agilizar e padronizar a estrutura de seu ambiente, garantindo a qualidade dos códigos no ambiente de desenvolvimento até sua implementação no ambiente de produção, que é realizada automaticamente após a aprovação dos artefatos.
+Nesse documento contém o procedimento para implementar essa estrutura de CI/CD utilizando Github Actions e o ambiente Azure.</p>
 
 ## Pré-requisitos:
 
@@ -30,8 +30,8 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 * Possuir ambiente Synapse de Desenvolvimento(DEV) e produção(PROD);<br><br>
 
 ## Configuração:
-1) Vincular ambiente ao git-hub actions: Abra o Synapse-DEV, selecione a opção **MANAGE** e em seguida a ultima opção de git-configuration, como mostra a imagem abaixo:
-<br><br>
+<p align="justify">1) Vincular ambiente ao git-hub actions: Abra o Synapse-DEV, selecione a opção **MANAGE** e em seguida a ultima opção de git-configuration, como mostra a imagem abaixo:</p>
+<br>
 <kbd>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cd9481c6-6cb6-44de-ad60-46f05e1551a6">
 </kbd>

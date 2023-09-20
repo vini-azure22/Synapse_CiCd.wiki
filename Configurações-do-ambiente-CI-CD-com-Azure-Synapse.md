@@ -32,25 +32,29 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 ## Configuração:
 1) Vincular ambiente ao git-hub actions: Abra o Synapse-DEV, selecione a opção **MANAGE** e em seguida a ultima opção de git-configuration, como mostra a imagem abaixo:
 <br><br>
-<img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cd9481c6-6cb6-44de-ad60-46f05e1551a6">
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cd9481c6-6cb6-44de-ad60-46f05e1551a6">
+</kbd>
 <br><br>
 
-2) Selecione o botão **Configurar** no meio da tela.
-<br><br>
-<img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cfd051c7-3996-4886-a646-d78661024288">
+   Em seguida, selecione o botão **Configurar** no meio da tela.
 <br><br>
 
-3) Em **Tipo de Repositório**, selecionar **GitHub** e em seguida colocar o nome do proprietário da conta:
+2) Em **Tipo de Repositório**, selecionar **GitHub** e em seguida colocar o nome do proprietário da conta:
 <br><br>
+<kbd>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/4ee41b11-3399-4efa-886c-7212d6c1cbe7">
+</kbd>
 <br><br>
 
-4) Selecionar o repositório desejado e nos campos seguintes adicionar:<br>
+3) Selecionar o repositório desejado e nos campos seguintes adicionar:<br>
 **Branch de colaboração:** Colocar a Workspace_publish<br>
 **Branch de publicação:** Colocar a Branch Main<br>
 **Pasta Raíz:** Deixar default<br>
 <br><br>
-<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/6287a19e-00c5-4783-a350-df3b8f126a81">
+<kbd>
+<img width="800" height="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/6287a19e-00c5-4783-a350-df3b8f126a81">
+</kbd>
 <br><br>
 
 ## Configurar Github
@@ -58,7 +62,9 @@ Inicialmente, faça uma primeira publicação no ambiente Sinapse DEV para que o
 Dentro da conta do GitHub,repositório do synapse e do workspace-publish, crie um caminho de pastas seguindo este padrão: .github/workflows/
 
 <br><br>
-<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/66cf6c3c-05d4-4301-8a01-449b9ab72fdb">
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/66cf6c3c-05d4-4301-8a01-449b9ab72fdb">
+</kbd>
 <br><br>
 
 E no final deve ser colocado o arquivo com os parâmetros de ambiente, no caso o arquivo: syn-deploy.yml deve ser posto seguindo o path da imagem mostrada acima. 
@@ -68,7 +74,9 @@ Dentro do arquivo .yml, você deve adequar as tres linhas "TemplateFile","Parame
 Observe que, o arquivo contém linhas que serão valores herdados do Github Secrets(considere os que estão com "${{secrets.____}}).
 Esses serão os secrets que terão que ser atribuídos no Github
 <br><br>
-![image](https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/f667ba78-7060-4cea-a2c3-c33ad6bd1c6a)
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/f667ba78-7060-4cea-a2c3-c33ad6bd1c6a">
+</kbd>
 <br><br>
 
 *Observação*
@@ -82,13 +90,17 @@ A terceira linha mostrada "OverrideArmParameters" não será preciso alterar nes
 * TENANTID
 
 <br><br>
-<img width="700" alt="MicrosoftTeams-image(18)" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c085bbd7-fe34-4997-a51d-a4f1ff465fb8">
+<kbd>
+<img width="800" alt="MicrosoftTeams-image(18)" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c085bbd7-fe34-4997-a51d-a4f1ff465fb8">
+</kbd>
 <br><br>
 
 
 Após isso, vá em **settings**, e ao lado esquerdo da tela, vá em **Secrets and variables>Actions**. Na aba "Secrets", selecione **"New repository secret"**. Nesse repositório que será atribuído o valor das variáveis que serão herdadas no arquivo syn-deploy.yml.
 <br><br>
-<img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a744988a-e72f-4b05-a720-bc482f50bd3c">
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a744988a-e72f-4b05-a720-bc482f50bd3c">
+</kbd>
 <br><br>
 
 Atribua o nome do secret e o valor. Nesse caso, será atribuído para cada um desses:
@@ -105,9 +117,7 @@ Atribua o nome do secret e o valor. Nesse caso, será atribuído para cada um de
 **Secret =** '[nome do seu workspace]'<br>
 
 Em seguida, clique em **Add secret**.
- 
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/691c3e75-2b2b-4f40-b4ef-4370e9ff4775"><br>
-
 **Vale ressaltar que todos esses parâmetros devem ser preenchidos com os dados do ambiente de Produção**.<br>
 
 ## Como encontrá-los:
@@ -250,7 +260,7 @@ Em sua branch no ambiente de Desenvolvimento após existir mudanças, o processo
 <br><br><br>
 5) Após isso, entre no ambiente de produção e você verá suas alterações no ambiente de produção:
 <br><br>
-<img width="232" alt="IMAGEM5" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cb77a586-d007-4661-8598-918092041f05">
+<img width="400" alt="IMAGEM5" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cb77a586-d007-4661-8598-918092041f05">
 <br><br><br>
 ## Estrutura do projeto
 

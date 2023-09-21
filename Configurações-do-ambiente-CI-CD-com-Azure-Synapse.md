@@ -30,7 +30,8 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 * Possuir ambiente Synapse de Desenvolvimento(DEV) e produção(PROD);<br><br>
 
 ## Configuração:
-<p align="justify">1) Vincular ambiente ao git-hub actions: Abra o Synapse-DEV, selecione a opção **MANAGE** e em seguida a ultima opção de git-configuration, como mostra a imagem abaixo:</p>
+<p align="justify">
+1) Vincular ambiente ao git-hub actions: Abra o Synapse-DEV, selecione a opção **MANAGE** e em seguida a ultima opção de git-configuration, como mostra a imagem abaixo:</p>
 <br>
 <kbd>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cd9481c6-6cb6-44de-ad60-46f05e1551a6">
@@ -58,8 +59,8 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 <br><br>
 
 ## Configurar Github
-Inicialmente, faça uma primeira publicação no ambiente Sinapse DEV para que o Github crie uma branch chamada "Workspace_publish".
-Dentro da conta do GitHub,repositório do synapse e do workspace-publish, crie um caminho de pastas seguindo este padrão: .github/workflows/
+<p align="justify">Inicialmente, faça uma primeira publicação no ambiente Sinapse DEV para que o Github crie uma branch chamada "Workspace_publish".
+Dentro da conta do GitHub,repositório do synapse e do workspace-publish, crie um caminho de pastas seguindo este padrão: .github/workflows/</p>
 
 <br><br>
 <kbd>
@@ -70,9 +71,9 @@ Dentro da conta do GitHub,repositório do synapse e do workspace-publish, crie u
 E no final deve ser colocado o arquivo com os parâmetros de ambiente, no caso o arquivo: syn-deploy.yml deve ser posto seguindo o path da imagem mostrada acima. 
 
 
-Dentro do arquivo .yml, você deve adequar as tres linhas "TemplateFile","ParametersFile" e "OverrideArmParameters" com o nome do seu workspace, como mostra na imagem abaixo, destacado em vermelho. Considerando o meu workspace criado, ficou "azure-teste-dev".
+<p align="justify">Dentro do arquivo .yml, você deve adequar as tres linhas "TemplateFile","ParametersFile" e "OverrideArmParameters" com o nome do seu workspace, como mostra na imagem abaixo, destacado em vermelho. Considerando o meu workspace criado, ficou "azure-teste-dev".
 Observe que, o arquivo contém linhas que serão valores herdados do Github Secrets(considere os que estão com "${{secrets.____}}).
-Esses serão os secrets que terão que ser atribuídos no Github
+Esses serão os secrets que terão que ser atribuídos no Github</p>
 <br><br>
 <kbd>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/f667ba78-7060-4cea-a2c3-c33ad6bd1c6a">
@@ -80,7 +81,7 @@ Esses serão os secrets que terão que ser atribuídos no Github
 <br><br>
 
 *Observação*
-A terceira linha mostrada "OverrideArmParameters" não será preciso alterar nesse momento, pois iremos criar esse arquivo mais pra frente, podendo ser ignorada por enquanto.
+<p align="justify">A terceira linha mostrada "OverrideArmParameters" não será preciso alterar nesse momento, pois iremos criar esse arquivo mais pra frente, podendo ser ignorada por enquanto.</p>
 
 * WORKSPACENAME
 * RESOURCEGROUP
@@ -96,7 +97,7 @@ A terceira linha mostrada "OverrideArmParameters" não será preciso alterar nes
 <br><br>
 
 
-Após isso, vá em **settings**, e ao lado esquerdo da tela, vá em **Secrets and variables>Actions**. Na aba "Secrets", selecione **"New repository secret"**. Nesse repositório que será atribuído o valor das variáveis que serão herdadas no arquivo syn-deploy.yml.
+<p align="justify">Após isso, vá em **settings**, e ao lado esquerdo da tela, vá em **Secrets and variables>Actions**. Na aba "Secrets", selecione **"New repository secret"**. Nesse repositório que será atribuído o valor das variáveis que serão herdadas no arquivo syn-deploy.yml.</p>
 <br><br>
 <kbd>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a744988a-e72f-4b05-a720-bc482f50bd3c">
@@ -116,8 +117,10 @@ Atribua o nome do secret e o valor. Nesse caso, será atribuído para cada um de
 **Name =** 'WORKSPACENAME'<br>
 **Secret =** '[nome do seu workspace]'<br>
 
-Em seguida, clique em **Add secret**.
+Em seguida, clique em **Add secret**.<br>
+<kbd>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/691c3e75-2b2b-4f40-b4ef-4370e9ff4775"><br>
+</kbd><br>
 **Vale ressaltar que todos esses parâmetros devem ser preenchidos com os dados do ambiente de Produção**.<br>
 
 ## Como encontrá-los:
@@ -128,20 +131,26 @@ A imagem abaixo mostra como encontrar esses parâmetros no seu workspace:
 
 Para o SUBSCRIPTIONID você deve abrir seu workspace e logo sem seguida verá o parâmetro:
 <br><br>
-<img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/4b24e1df-d45e-4078-9a2a-68f5df4e3089">
-
-Para o **CLIENTID**, acesse o Azure Active Directory, vá nas opções na lateral esquerda e selecionar App registration como mostra a imagem:
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/4b24e1df-d45e-4078-9a2a-68f5df4e3089">
+</kbd>
+<p align="justify">Para o **CLIENTID**, acesse o Azure Active Directory, vá nas opções na lateral esquerda e selecionar App registration como mostra a imagem:</p>
 <br><br>
-<img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/df66c914-fb40-4ea7-a6ff-22a260d3cbaa"><br><br>
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/df66c914-fb40-4ea7-a6ff-22a260d3cbaa"><br><br>
+</kbd>
 <br><br>
 Após isso, deve ser criado um usuário que será atríbuido permissões nos próximos passos:<br><br>
 <br><br>
-<img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/b20c0112-58c8-4e79-9e71-c353a8ca292a"><br>
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/b20c0112-58c8-4e79-9e71-c353a8ca292a"><br>
+</kbd>
 <br><br>
 Na aba All Aplications, você encontrará o usuário criado e seu **CLIENTID**:<br><br>
-
+<kbd>
 <img width="1000" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/647496ae-abd9-4b8e-b361-5133fd89ba52"><br>
-
+</kbd>
+<br><br>
 Para encontrar o **TENANTID**, basta clicar no usuário criado na etapa anterior. No caso de exemplo, clique em USER-GIT <br>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/ee568520-d1e3-489d-980d-fbc1a4a8b037"><br>
 

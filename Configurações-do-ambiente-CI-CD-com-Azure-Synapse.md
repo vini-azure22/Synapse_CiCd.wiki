@@ -30,8 +30,20 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 * Possuir ambiente Synapse de Desenvolvimento(DEV) e produção(PROD);<br><br>
 
 ## Configuração:
+<p align="justify"> No seu repositório, aperte em <strong>creating a new file<strong></p>
+<kbd>
+<br><br>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/2bcd8beb-74ce-44de-b009-942da3b396f7">
+</kbd>
+<br><br><br>
+<p align="justify"> No caminho de pastas, crie um arquivo chamado "readme.yml" na seguinte estrutura de pasta ".github/workflows/readme.yml". Após feito isso, aperte em <strong>Commit Changes...<strong></p>
+<kbd>
+<br><br>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/209a8179-1f60-4bdf-9296-83b945302282">
+</kbd>
+<br><br><br>
 <p align="justify">
-1) Vincular ambiente ao git-hub actions: Abra o Synapse-DEV, selecione a opção **MANAGE** e em seguida a ultima opção de git-configuration, como mostra a imagem abaixo:</p>
+1) Vincular ambiente ao git-hub actions: Abra o Synapse-DEV, selecione a opção <strong>MANAGE</strong> e em seguida a ultima opção de git-configuration, como mostra a imagem abaixo:</p>
 <br>
 <kbd>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cd9481c6-6cb6-44de-ad60-46f05e1551a6">
@@ -48,13 +60,11 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 </kbd>
 <br><br>
 
-3) Selecionar o repositório desejado e nos campos seguintes adicionar:<br>
-**Branch de colaboração:** Colocar a Workspace_publish<br>
-**Branch de publicação:** Colocar a Branch Main<br>
-**Pasta Raíz:** Deixar default<br>
+3) Selecionar o repositório desejado e todos os campos serão preenchidos automaticamente. Não mexa em nenhuma configuração e aperte em "Apply".<br>
+
 <br><br>
 <kbd>
-<img width="800" height="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/6287a19e-00c5-4783-a350-df3b8f126a81">
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/cbe079a6-d49a-412a-9f5c-ec635f3e18b6">
 </kbd>
 <br><br>
 

@@ -152,69 +152,95 @@ Na aba All Aplications, você encontrará o usuário criado e seu **CLIENTID**:<
 </kbd>
 <br><br>
 Para encontrar o **TENANTID**, basta clicar no usuário criado na etapa anterior. No caso de exemplo, clique em USER-GIT <br>
-<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/ee568520-d1e3-489d-980d-fbc1a4a8b037"><br>
-
+<kbd>
+<img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/ee568520-d1e3-489d-980d-fbc1a4a8b037">
+</kbd>
+<br><br>
 Para o **CLIENTSECRET** ainda no passo anterior, na barra de opções lateral esquerda você irá encontrar a opção *Certificates & secrets* e após clicar nessa opção, clique em **+New client secret** e criar uma identidade:
 <br>
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/e519d68a-3a76-4f70-87bf-9282abb17059">
+</kbd>
 <br>
 
 Coloque uma descrição de sua preferência e no campo abaixo você pode deixar 90 dias por padrão. Após feito isso você pode clicar em *Add* e então voltar para a página anterior:
 <br><br>
+<kbd>
 <img width="1000"  height="500" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/610c3c7e-1c7c-4ade-9aff-cc3ceea9001c">
+</kbd>
 <br><br>
 
 Com todos os parâmetros preenchidos, entre no seu workspace do Synapse de Produção e vá nas opções de **Access Control(IAM)** e clicar em Role assignment, como mostra a imagem abaixo:
 
 <br><br>
+<kbd>
 <img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cf32881b-888f-4fe5-b540-4233213000e5">
+</kbd>
 <br><br>
 
 Selecione a primeira opção de *Reader* e em seguida em *Next*
 <br><br>
-![image](https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/8fb1e6b7-ef91-4780-8866-68976ceaec79)
+<kbd>
+<img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/8fb1e6b7-ef91-4780-8866-68976ceaec79">
+</kbd>
 <br><br>
 Após isso clicar na opção *Select Members* para selecionar o usuário para dar permissão de Reader ao Resource Group:
 <br>
+<kbd>
 <img width="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/ded5985b-e1ae-4bac-9d5a-85d70ab0b71d">
+</kbd>
 <br><br>
 
 Após criado a permissão de *READER*, abra o Synapse de produção e acesse o Access Control (IAM) exatamente do mesmo jeito do passo anterior, mas agora dando permissão de *Contributor* ao workspace de produção.
 Então novamente clicar em *Role Assigment* e depois em *Add* e então selecionar *Privileged Admnistrator roles* como mostra a imagem abaixo:
 <br><br>
+<kbd>
 <img width="2100" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/17ac8e05-548e-441c-ac16-700e4895e228">
+</kbd>
 <br><br>
 
 Clique em *Select Members* e selecione o usuário para aplicar essa permissão de *Contributor*:
 <br><br>
+<kbd>
 <img width="1000" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/3ad9c74b-584a-46d7-8c26-330fed09ddd3">
+</kbd>
 <br><br>
 
 Após esses passos, você terá o usuario com permissões de Reader no resource group e Contributor no workspace de produção.
 
 Por ultimo abra o Synapse Studio, acesse a opção **Manage** na lateral esquerda:
 <br><br>
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/a0778f1c-5cd7-4c39-bafd-4095eaa669ad">
+</kbd>
 <br><br>
 
 Após isso, vá em **Access control** no menu lateral esquerdo e clicar em **Adicionar** para atribuir a função de **Editor de Artefato** ao usuário anteriormente criado, e na barra de baixo você deve selecionar o usuário que deseja atribuir:
 <br><br>
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/3437f11a-f249-4ae7-bd22-72c9e5d19ea8">
+</kbd>
 <br><br>
 ## Configurar Azure Key Vault
 **Deverá ser criado um Key Vault para cada ambiente Synapse DEV e PROD**.
 
 Passo 1: Em sua conta do Synapse, vá até a barra de pesquisa e digite por **Key Vault**, e após isso clique em **Create**
 <br><br>
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/aea32c73-2fe9-45eb-a110-48ab4b651220">
+</kbd>
 <br><br>
 Após isso, preencha as informações de criação do key vault atribuindo o resource group que foi criado no Synapse de Desenvolvimento. Em seguida, vá até Next e Review+Create. 
 <br><br>
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/a0f521a5-f8f3-4249-96c0-28d95324c963">
+</kbd>
 <br><br>
 Após dar permissão de acesso ao usuário para criar os Secrets dentro do Key-Vault, crie os secrets com o mesmo nome do arquivo .yml dos passos anteriores.(argumentar melhor).
 <br><br>
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/8ac96d49-fed9-4748-91bd-32e353bdbe3a">
+</kbd>
 <br><br>
 **Obs: Todo esse passo deve ser feito para ambiente de PRD também, com algumas ressalvas que iremos ver logo a baixo.**
 
@@ -223,14 +249,20 @@ Para o ambiente de produção você deve seguir os passos a seguir:
  
 Ir no Key Vault, clicar na lateral esquerda em **Access Control(IAM)** e em seguida abra **Role Assignments** e procure por **KEY VAULT SECRETS OFFICER**. Em seguida, clique em Next:
 <br><br>
+<kbd>
 <img width="1600" height="900 alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c4b6a4d2-ec4e-4dda-b556-a6558701b14b">
+</kbd>
 <br><br>
 Feito isso, vá em **Members** e na opção **Assign access to** selecione **"Managed identity"**. Depois de selecionado, clique em **+Select Members**.
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/1eee6650-428e-4f7d-8938-018bfe8ae37c">
+</kbd>
 <br><br>
 Selecione sua subscription. Em **Managed Identity** selecione Synapse workspace(). Depois disso, selecione seu ambiente Synapse de Produção.
 <br><br>
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/88f5b025-1cc9-4a15-9067-27d47966a824)">
+</kbd>
 <br><br>
 
 Agora sua permissão foi atribuida ao ambiente de produção.
@@ -238,38 +270,54 @@ Agora sua permissão foi atribuida ao ambiente de produção.
 O proximo passo você precisa publicar algo novamente em DEV com o KV devidamente criado. Após isso você deverá entrar em seu arquivo TemplateWorkspace e 
 buscar o nome do KV que foi gerado automaticamente (geralmente ele é criado na linha 20) como mostra abaixo:
 <br><br>
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/5e431ae6-8f16-4de0-b4d4-d98653faceb9">
+</kbd>
 <br><br>
 Após encontrar esses parametros, crie um arquivo chamado ParameterPRD.json dentro da pasta do seu workspace de DEV e cole esses parametros no formato chave-valor:
-<BR><BR>
+<br><br>
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/971224ab-0932-41ca-9363-bb2fc46a809c">
-<BR><BR>
+</kbd>
+<br><br>
 Após feito isso, você devera voltar no seu arquivo .yaml e na linha de "OverrideArmParameters" e você devera preenchê-lo com o nome de seu workspace e o nome do arquivo que voce criou chamado: ParameterPRD.json assim como mostra a imagem abaixo:
 <br><br>
+<kbd>
 <img width="600" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/36ea49af-9b94-4716-94a3-989a24090f23">
+</kbd>
 <br><br>
 
 ## Usabilidade
 Em sua branch no ambiente de Desenvolvimento após existir mudanças, o processo para levar para produção ira seguir esses passos:
 1) Realize um commit com suas mudanças. No exemplo abaixo, iremos utilizar a "Pipeline 2" que não existe em produção:
 <br><br>
+<kbd>
 <img width="587" alt="imagem1" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/30d26293-38b7-444c-8700-d30f4635f8d8">
+</kbd>
 <br><br><br>
 2) Crie um pull request para branch principal. No exemplo é a "main branch": 
 <br><br>
+<kbd>
 <img width="202" alt="MicrosoftTeams-image (40)" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/87d75eeb-ae2c-4c42-b63e-62ec5de195fa">
+</kbd>
 <br><br><br>
 3) Após seu Pull Request ser aprovado, a "main branch" ira possuir todas as suas alterações. Portanto, o responsável pelo Pull Request, deverá clicar em Plublicar como mostra a imagem abaixo:
 <br><br>
+<kbd>
 <img width="310" alt="IMAGEM3" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/00ed549b-3752-4a26-a5d2-05dbecb80805">
+</kbd>
 <br><br><br>
 4) Aguarde até que a mensagem de sucesso apareça em sua tela:
 <br><br>
+<kbd>
 <img width="957" alt="IMAGEM4" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/90c860d6-0638-4854-afb7-aac06e062e5a">
+</kbd>
 <br><br><br>
 5) Após isso, entre no ambiente de produção e você verá suas alterações no ambiente de produção:
 <br><br>
+<kbd>
 <img width="400" alt="IMAGEM5" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cb77a586-d007-4661-8598-918092041f05">
+</kbd>
 <br><br><br>
 ## Estrutura do projeto
 

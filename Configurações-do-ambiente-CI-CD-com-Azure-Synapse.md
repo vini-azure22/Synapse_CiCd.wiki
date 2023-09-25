@@ -29,8 +29,8 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 * Conceder permissão do Service Principal;
 * Possuir ambiente Synapse de Desenvolvimento(DEV) e produção(PROD);<br><br>
 
-## Configuração:
-<p align="justify"> No seu repositório, aperte em <strong>creating a new file<strong></p>
+## Configuração Github:
+<p align="justify"> No seu repositório Github, aperte em <strong>creating a new file<strong></p>
 <kbd>
 <br><br>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/2bcd8beb-74ce-44de-b009-942da3b396f7">
@@ -60,13 +60,58 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 </kbd>
 <br><br>
 
-3) Selecionar o repositório desejado e todos os campos serão preenchidos automaticamente. Não mexa em nenhuma configuração e aperte em "Apply".<br>
+3) Selecionar o repositório desejado e todos os campos serão preenchidos automaticamente. Não mexa em nenhuma configuração e aperte em <strong>Apply.</strong><br>
 
 <br><br>
 <kbd>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/cbe079a6-d49a-412a-9f5c-ec635f3e18b6">
 </kbd>
 <br><br>
+
+Para criar uma nova branch, no canto superior esquerdo clique em <strong>main branch</strong> e em seguida clique em <strong>New Branch[Alt+N]</strong>.
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/df7cc483-ac19-449d-8fac-f763ecfc1e06">
+</kbd>
+<br><br>
+Coloque um nome para sua branch e crie conforme o exemplo abaixo. Em seguida, aperte em <strong>Create</strong>.
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/c2eb2066-48b3-47d9-a3df-8d35217d3bc1">
+</kbd>
+<br><br>
+<p align="justify">Para a criação da branch <strong>workspace_publish</strong>, precisamos inicialmente fazer uma publicação no Synapse DEV. Na mesma branch que você acabou de criar, crie uma pipeline com uma atividade <strong> Set variable </strong> e crie uma variável.Após criado, aperte em <strong> Commit all</strong><p> 
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/8f5218fc-bf90-404c-9846-041de95a6b1b">
+</kbd>
+<br><br>
+Após isso, aperte em <strong>OK</strong><br>
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/bcfc6147-3a8d-4983-9672-0e7adfdf3f7c">
+</kbd>
+<br><br>
+<p align="justify">Feito isso, precisará ser criado um Pull Request. Para isso, clique no nome da sua branch criada no canto superior esquerdo e procure por <strong>Create pull request[Alt+P]</strong></p>.
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/78303962-1a98-4a33-935a-fe5ff84eb807">
+</kbd>
+<br><br>
+<p align="justify">Abra seu repositório Github,  clique em <strong> Create pull request</strong> ou <strong>Compare & pull request</strong> como mostra a imagem abaixo:</p>
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/ce4c682d-a0ed-4eb4-948c-209e7afcebcd">
+</kbd>
+<br><br>
+Vai abrir uma aba "Open a pull request". Clique em <strong>Create pull request</strong>.
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/f9628d4c-4ab9-4de1-bb6c-4618b811dc55">
+</kbd>
+<br><br>
+<strong>Confirm merge</strong>.<br>
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/632e7013-3f1a-4c6f-8180-a6dfbf98b5da">
+</kbd>
+<br><br>
+Realizado os passos anteriores, abra agora sua <strong>main branch</strong> e clique em <strong>Publish</strong>.
+<kbd>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/812bc13a-e59b-4875-951a-9d3646588732">
+</kbd>
 
 ## Configurar Github
 <p align="justify">Inicialmente, faça uma primeira publicação no ambiente Sinapse DEV para que o Github crie uma branch chamada "Workspace_publish".

@@ -375,11 +375,20 @@ Em sua branch no ambiente de Desenvolvimento após existir mudanças, o processo
 <img width="400" alt="IMAGEM5" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cb77a586-d007-4661-8598-918092041f05">
 </kbd>
 <br><br><br>
+
 ## Estrutura do projeto
 
-## Licença
 
-3
+<br><br><br>
+🔓 Licença
+
+Este projeto é disponibilizado sob os termos da Licença MIT.
+
+Direitos autorais 2023 Ernst & Young (EY)
+
+A permissão é concedida, gratuitamente, a qualquer pessoa que obtenha uma cópia deste software e dos arquivos de documentação associados (o "Software"), para tratar o Software sem restrições, incluindo, sem limitação, os direitos de usar, copiar, modificar, mesclar, publicar, distribuir, sublicenciar e/ou vender cópias do Software, e permitir que as pessoas a quem o Software seja fornecido façam isso, sujeitas às seguintes condições:
+
+O aviso de direitos autorais acima e este aviso de permissão devem ser incluídos em todas as cópias ou partes substanciais do Software.
 
 
 

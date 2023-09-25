@@ -63,8 +63,9 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 3) Selecionar o repositório desejado e todos os campos serão preenchidos automaticamente. Não mexa em nenhuma configuração e aperte em <strong>Apply.</strong><br>
 
 <br><br>
+
 <kbd>
-<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/cbe079a6-d49a-412a-9f5c-ec635f3e18b6">
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/7c0df6f0-4302-42fc-bcd6-fd04bb5537b3">
 </kbd>
 <br><br>
 

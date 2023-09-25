@@ -380,7 +380,7 @@ Em sua branch no ambiente de Desenvolvimento após existir mudanças, o processo
 
 
 <br><br><br>
-🔓 Licença
+## Licença
 
 Este projeto é disponibilizado sob os termos da Licença MIT.
 

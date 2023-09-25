@@ -114,7 +114,7 @@ Realizado os passos anteriores, abra agora sua <strong>main branch</strong> e cl
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/812bc13a-e59b-4875-951a-9d3646588732">
 </kbd>
 
-## Configurar Github
+## Configurações Repositório Github
 <p align="justify">Inicialmente, faça uma primeira publicação no ambiente Sinapse DEV para que o Github crie uma branch chamada "Workspace_publish".
 Dentro da conta do GitHub,repositório do synapse e do workspace-publish, crie um caminho de pastas seguindo este padrão: .github/workflows/</p>
 

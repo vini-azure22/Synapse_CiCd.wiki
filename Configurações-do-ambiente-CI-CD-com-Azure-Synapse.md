@@ -306,7 +306,7 @@ Para o ambiente de produção você deve seguir os passos a seguir:
 Ir no Key Vault, clicar na lateral esquerda em **Access Control(IAM)** e em seguida abra **Role Assignments** e procure por **KEY VAULT SECRETS OFFICER**. Em seguida, clique em Next:
 <br><br>
 <kbd>
-<img width="1600" height="900 alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c4b6a4d2-ec4e-4dda-b556-a6558701b14b">
+<img width="1600" height="900" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/c4b6a4d2-ec4e-4dda-b556-a6558701b14b">
 </kbd>
 <br><br>
 Feito isso, vá em **Members** e na opção **Assign access to** selecione **"Managed identity"**. Depois de selecionado, clique em **+Select Members**.

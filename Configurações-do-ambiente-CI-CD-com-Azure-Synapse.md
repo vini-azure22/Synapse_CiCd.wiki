@@ -30,7 +30,7 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 * Possuir ambiente Synapse de Desenvolvimento(DEV) e produção(PROD);<br><br>
 
 ## Configuração Github:
-<p align="justify"> No seu repositório Github, aperte em <strong>creating a new file<strong></p>
+<p align="justify"> No seu repositório Github, aperte em <strong>creating a new file<strong>.</p>
 <kbd>
 <br><br>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/145786554/2bcd8beb-74ce-44de-b009-942da3b396f7">
@@ -46,11 +46,11 @@ Nesse documento contém o procedimento para implementar essa estrutura de CI/CD 
 1) Vincular ambiente ao git-hub actions: Abra o Synapse-DEV, selecione a opção <strong>MANAGE</strong> e em seguida a ultima opção de git-configuration, como mostra a imagem abaixo:</p>
 <br>
 <kbd>
-<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/cd9481c6-6cb6-44de-ad60-46f05e1551a6">
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/73370525-6b2a-4296-845d-fd1a42bec98e">
 </kbd>
 <br><br>
 
-   Em seguida, selecione o botão **Configurar** no meio da tela.
+Em seguida, selecione o botão **Configurar** no meio da tela.
 <br><br>
 
 2) Em **Tipo de Repositório**, selecionar **GitHub** e em seguida colocar o nome do proprietário da conta:
@@ -190,10 +190,10 @@ Para o SUBSCRIPTIONID você deve abrir seu workspace e logo sem seguida verá o 
 <kbd>
 <img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/4b24e1df-d45e-4078-9a2a-68f5df4e3089">
 </kbd>
-<p align="justify">Para o **CLIENTID**, acesse o Azure Active Directory, vá nas opções na lateral esquerda e selecionar App registration como mostra a imagem:</p>
+<p align="justify">Para o **CLIENTID**, na barra de pesquisa digite App Registrations e clique:</p>
 <br><br>
 <kbd>
-<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/141336497/df66c914-fb40-4ea7-a6ff-22a260d3cbaa"><br><br>
+<img width="800" alt="image" src="https://github.com/vini-azure22/Synapse_CiCd/assets/102155624/2837fd29-dfea-4bdf-ad58-15f1bca46545"><br><br>
 </kbd>
 <br><br>
 Após isso, deve ser criado um usuário que será atríbuido permissões nos próximos passos:<br><br>
